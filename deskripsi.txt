@@ -1,0 +1,3 @@
+buatlah design seperti design yang sudah diberikan
+
+background: #121212;
